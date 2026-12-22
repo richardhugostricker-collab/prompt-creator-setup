@@ -76,7 +76,9 @@ Petit essai à l'aveugle, décembre 2026, Claude Opus 5.6 : deux personnes inven
 | Sans aucun skill | 5,7 | 16 |
 | Avec le `prompt-creator` de quelqu'un d'autre | 4,8 | 21 |
 
-À lire avec prudence : l'essai est petit, les personnes sont fictives, la version sans skill ne savait rien d'elles, et les skills testés venaient d'une version un peu antérieure à celle-ci. Ce que l'essai suggère : le skill écrit pour quelqu'un d'autre n'aide pas, le tien oui. Les données sont dans [`essais/`](essais/), refais-le et dis-nous.
+À lire avec prudence : l'essai est petit, les personnes sont fictives, la version sans skill ne savait rien d'elles, et les skills testés venaient d'une version un peu antérieure à celle-ci. Second essai, avec quelqu'un qui utilisait déjà le `prompt-creator` d'un ami : 6,8 avec l'ancien, 7,9 avec le sien (5 demandes, corrections divisées par deux). L'écart est plus petit, et deux demandes sur cinq donnent la même note.
+
+Ce que ces essais suggèrent : le skill écrit pour quelqu'un d'autre n'aide pas, le tien oui. Les données sont dans [`essais/`](essais/), refais-les et dis-nous.
 
 ## Limites connues
 
